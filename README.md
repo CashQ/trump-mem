@@ -64,6 +64,8 @@ A: The results are so accurate, you wouldn't believe it. Frankly, the accuracy i
 
 > "Bigly retrieval for very important thoughts." - *Tech reviewer*
 
+> "I forgot to close the door to my bunker and paid the price. Total disaster. Learn from my mistake - use trump-mem. Tremendous system." - *Anonymous Dictator*
+
 ## Roadmap
 
 - Add executive memory mode
